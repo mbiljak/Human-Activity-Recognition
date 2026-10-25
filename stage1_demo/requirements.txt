@@ -1,0 +1,13 @@
+# Stage-1 checkpoint (Lab 6). Python 3.12 (tested 3.12.13, macOS arm64 / Apple M5, PyTorch MPS backend).
+# Stage 1 needs no hyper-parameter-search library: both searches are exhaustive grids written in the notebook.
+torch==2.14.0
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+jupyter==1.1.1
+notebook==7.6.2
+nbconvert==7.17.1
+nbformat==5.11.1
+ipykernel==7.3.0
