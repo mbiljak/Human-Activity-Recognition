@@ -1,0 +1,39 @@
+{
+ "name": "TCN",
+ "family": "TCN",
+ "cfg": {
+  "lr": 0.001,
+  "channels": 64,
+  "kernel": 5,
+  "dropout": 0.1
+ },
+ "seq_len": 128,
+ "seed": 42,
+ "params": 190150,
+ "run_key": "ec2200a7aa",
+ "val_macro_f1": 0.9245978204195818,
+ "val_accuracy": 0.9200680272108843,
+ "sel_val_macro_f1_mean_3seeds": 0.9216976553841225,
+ "sel_val_macro_f1_std": 0.006393332685758272,
+ "epochs_run": 12,
+ "best_epoch": 2,
+ "train_time_s": 9.616887958021834,
+ "preprocessing": "models/preprocessing.json",
+ "split_id": "f7d6f076",
+ "protocol": {
+  "version": 1,
+  "loss": "cross_entropy",
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "batch_size": 128,
+  "max_epochs": 60,
+  "patience": 10,
+  "monitor": "val_loss",
+  "scheduler": "ReduceLROnPlateau(factor=0.5,patience=4)",
+  "augmentation": "none",
+  "device_type": "mps"
+ },
+ "git_commit_at_training": "65e3f77-dirty",
+ "saved_at_commit": "1723701"
+}
