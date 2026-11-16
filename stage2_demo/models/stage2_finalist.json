@@ -61,8 +61,8 @@
   "total_acc_z"
  ],
  "selected_on": "mean validation macro-F1 over seeds 42-44 (tie-break: fewer parameters); test never used",
- "saved_at_commit": "1723701",
- "saved_at": "2026-11-15 18:51:38",
+ "saved_at_commit": "7b7917e-dirty",
+ "saved_at": "2026-11-16 00:59:02",
  "val_pred_first64_cpu": [
   4,
   4,
