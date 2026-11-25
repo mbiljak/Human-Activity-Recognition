@@ -1,3 +1,82 @@
+Section 2
+when we don't split by person there is overlapping windows causing leakage also there 
+
+Section 7
+comparing all stage 1 models 
+
+logistic regression and CNN performed the best.
+
+logistic regression is much simpler but does well because it is given hand crafted features where as CNN has to infer them. 
+
+Also, most heavily regularised configuration won in both grids because there are only 16 subjects to go off of 
+
+Section 8
+The MLP flattens the window while the CNN works better by actually identifying the patterns. The RNN works as a rolling summary of the data
+
+This should help because things like walking is a temporal activity so reading it left to right should help the model better understand it. 
+
+Plain RNN has a hard time decideing what to keep and an obvious vanishing gradient problem. 
+
+We add gates with LSTM and GRU to help with this
+
+LSTM>GRU>RNN
+
+RNN is super weak and unstable 
+
+one layer LSTM beats 2 layers because it starts losing the capacity for regulization 
+
+CNN is till way faster to train for a very similar score costing 4x less
+
+We think the reason for this is because there isn't enough walking strides in each window. memory archietectures work better when there is a longer horizon period
+
+it also doesnt help the differentiation of sitting and standing because those depend on a gravity vector not anything memory based and its static  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Stage 2 demo notes (Lab 9) — what to say, in order
 
 Marking: models 4.0 · controlled comparison 2.0 · HPO evidence 1.0 · model selection 1.5 · live explanation 1.5.
