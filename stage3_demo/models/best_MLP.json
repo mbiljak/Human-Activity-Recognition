@@ -1,0 +1,40 @@
+{
+ "name": "MLP",
+ "family": "MLP",
+ "cfg": {
+  "hidden": [
+   256
+  ],
+  "dropout": 0.5,
+  "lr": 0.0003
+ },
+ "seq_len": 128,
+ "seed": 42,
+ "params": 296710,
+ "run_key": "8d765e51b0",
+ "val_macro_f1": 0.8869542635345008,
+ "val_accuracy": 0.8837868480725624,
+ "sel_val_macro_f1_mean_3seeds": 0.8866639466296542,
+ "sel_val_macro_f1_std": 0.0002815336158437765,
+ "epochs_run": 21,
+ "best_epoch": 11,
+ "train_time_s": 0.5283158749807626,
+ "preprocessing": "models/preprocessing.json",
+ "split_id": "f7d6f076",
+ "protocol": {
+  "version": 1,
+  "loss": "cross_entropy",
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "batch_size": 128,
+  "max_epochs": 60,
+  "patience": 10,
+  "monitor": "val_loss",
+  "scheduler": "ReduceLROnPlateau(factor=0.5,patience=4)",
+  "augmentation": "none",
+  "device_type": "mps"
+ },
+ "git_commit_at_training": "3b4a85b",
+ "saved_at_commit": "67006d1-dirty"
+}

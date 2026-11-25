@@ -1,0 +1,39 @@
+{
+ "name": "RNN",
+ "family": "RNN",
+ "cfg": {
+  "dropout": 0.2,
+  "lr": 0.001,
+  "hidden": 128,
+  "layers": 1
+ },
+ "seq_len": 128,
+ "seed": 42,
+ "params": 18566,
+ "run_key": "c0c990dbc6",
+ "val_macro_f1": 0.8737469182958916,
+ "val_accuracy": 0.8701814058956916,
+ "sel_val_macro_f1_mean_3seeds": 0.8679040704762141,
+ "sel_val_macro_f1_std": 0.039910863199759845,
+ "epochs_run": 41,
+ "best_epoch": 31,
+ "train_time_s": 27.64469695801381,
+ "preprocessing": "models/preprocessing.json",
+ "split_id": "f7d6f076",
+ "protocol": {
+  "version": 1,
+  "loss": "cross_entropy",
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "batch_size": 128,
+  "max_epochs": 60,
+  "patience": 10,
+  "monitor": "val_loss",
+  "scheduler": "ReduceLROnPlateau(factor=0.5,patience=4)",
+  "augmentation": "none",
+  "device_type": "mps"
+ },
+ "git_commit_at_training": "65e3f77-dirty",
+ "saved_at_commit": "67006d1-dirty"
+}
