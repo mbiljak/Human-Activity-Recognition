@@ -20,7 +20,7 @@ and figure-generation code is in this one notebook. It is committed after a full
 ## Problem
 | | |
 |---|---|
-| Dataset | Human Activity Recognition Using Smartphones, UCI id 240 (verified pool #14) |
+| Dataset | Human Activity Recognition Using Smartphones, UCI id 240 (verified pool #14) — source: <https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones> |
 | Target | activity ∈ {WALKING, WALKING_UPSTAIRS, WALKING_DOWNSTAIRS, SITTING, STANDING, LAYING} |
 | Inputs | 9 raw inertial channels (body acc xyz [g], gyro xyz [rad/s], total acc xyz [g]) at 50 Hz |
 | Lookback / horizon | 128 samples (2.56 s) / h = 0 (label the current window), hop 1.28 s |
@@ -112,7 +112,11 @@ On CPU-only machines expect several times longer (recurrent models are the slowe
 | Final | Submission | the commit adding this README | repository root |
 
 The git hash the notebooks print in §0 is the working-tree state when they were executed, which may differ from the
-commit that contains them. The submitted commit is the tip of `main` (`git rev-parse HEAD`).
+commit that contains them.
+
+## Final commit
+The final notebook, results and report are in commit `c62a43e`. The only later commit adds this section, and its
+hash is the one recorded in the course submission (the tip of `main`).
 
 ## Report
 [`AISE4010_Final_Report.pdf`](AISE4010_Final_Report.pdf) (4 pages).
