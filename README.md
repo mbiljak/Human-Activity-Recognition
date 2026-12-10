@@ -62,7 +62,7 @@ data/README.md                   how to obtain / place the dataset (raw data is 
 models/                          locked finalist (+config), training-only preprocessing state, best model of every family
 artifacts/                       CSV evidence: every grid/HPO trial, stage snapshots, final test table, log of every training run
 figures/                         every figure, written by the notebook cells (same Fig. numbers as the report)
-report/                          four-page IEEE report (LaTeX source + PDF)
+AISE4010_Final_Report.pdf        final four-page report
 stage1_demo/                     Stage-1 (Lab 6) checkpoint package, as demonstrated
 stage2_demo/                     Stage-2 (Lab 9) checkpoint package, as demonstrated
 stage3_demo/                     Stage-3 (Lab 11) final demonstration package
@@ -115,8 +115,7 @@ The git hash the notebooks print in §0 is the working-tree state when they were
 commit that contains them. The submitted commit is the tip of `main` (`git rev-parse HEAD`).
 
 ## Report
-`report/report.tex` (IEEE two-column, compiled with `tectonic report/report.tex`) → `report/report.pdf` (4 pages).
-Every figure and table in the report reuses a notebook identifier (see the exhibit index at the end of the notebook).
+[`AISE4010_Final_Report.pdf`](AISE4010_Final_Report.pdf) (4 pages).
 
 ## Citation
 D. Anguita, A. Ghio, L. Oneto, X. Parra, J. L. Reyes-Ortiz. *A Public Domain Dataset for Human Activity
