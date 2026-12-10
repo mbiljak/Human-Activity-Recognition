@@ -202,7 +202,7 @@ Sections run in lab order: §0 setup → §1 data/EDA → §2 split → §3 base
   can move metrics in the third decimal; the committed cache reproduces the shown outputs exactly.
 
 ## Commits
-Stage work was committed incrementally on `main`: Stage 1 `65e3f77`, Stage 2 `1dbb518`, Stage 3 `a94464c`, final
-report polish `f2a63aa`. This packaged folder is a later commit on the same branch. The hash in §0 / Table 25 is the
-checkout state at execution time (`-dirty`, because this folder was being added in that working tree); the commit
-that contains these outputs is the one adding `stage3_demo/`.
+Stage work was committed incrementally on `main`: Stage 1 ends at `1ed711e`, Stage 2 at `fa16efd`, Stage 3 at
+`a573d09` (`141b4b7` → `a573d09`). The hash in §0 / Table 25 is the working-tree state at execution time, before the
+work was committed to this repository, so it does not match a commit on `main`. The final submission notebook is
+[`../AISE4010_Project_Group06.ipynb`](../AISE4010_Project_Group06.ipynb).

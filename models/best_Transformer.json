@@ -1,0 +1,42 @@
+{
+ "name": "Transformer",
+ "family": "Transformer",
+ "cfg": {
+  "d_model": 64,
+  "heads": 4,
+  "ff_mult": 2,
+  "dropout": 0.1,
+  "patch": 16,
+  "layers": 3,
+  "lr": 0.001
+ },
+ "seq_len": 128,
+ "seed": 42,
+ "params": 110854,
+ "run_key": "bc42432a02",
+ "val_macro_f1": 0.9332870818546791,
+ "val_accuracy": 0.9285714285714286,
+ "sel_val_macro_f1_mean_3seeds": 0.9202345330584997,
+ "sel_val_macro_f1_std": 0.013919047575486133,
+ "epochs_run": 14,
+ "best_epoch": 4,
+ "train_time_s": 3.059085374989081,
+ "preprocessing": "models/preprocessing.json",
+ "split_id": "f7d6f076",
+ "protocol": {
+  "version": 1,
+  "loss": "cross_entropy",
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "batch_size": 128,
+  "max_epochs": 60,
+  "patience": 10,
+  "monitor": "val_loss",
+  "scheduler": "ReduceLROnPlateau(factor=0.5,patience=4)",
+  "augmentation": "none",
+  "device_type": "mps"
+ },
+ "git_commit_at_training": "1dbb518-dirty",
+ "saved_at_commit": "b156288"
+}

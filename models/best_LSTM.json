@@ -1,0 +1,39 @@
+{
+ "name": "LSTM",
+ "family": "LSTM",
+ "cfg": {
+  "dropout": 0.2,
+  "lr": 0.001,
+  "hidden": 128,
+  "layers": 1
+ },
+ "seq_len": 128,
+ "seed": 42,
+ "params": 71942,
+ "run_key": "01822e3904",
+ "val_macro_f1": 0.9392122228919564,
+ "val_accuracy": 0.9365079365079365,
+ "sel_val_macro_f1_mean_3seeds": 0.9209877051599552,
+ "sel_val_macro_f1_std": 0.025061079245497032,
+ "epochs_run": 20,
+ "best_epoch": 10,
+ "train_time_s": 8.582427709014155,
+ "preprocessing": "models/preprocessing.json",
+ "split_id": "f7d6f076",
+ "protocol": {
+  "version": 1,
+  "loss": "cross_entropy",
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "batch_size": 128,
+  "max_epochs": 60,
+  "patience": 10,
+  "monitor": "val_loss",
+  "scheduler": "ReduceLROnPlateau(factor=0.5,patience=4)",
+  "augmentation": "none",
+  "device_type": "mps"
+ },
+ "git_commit_at_training": "65e3f77-dirty",
+ "saved_at_commit": "b156288"
+}

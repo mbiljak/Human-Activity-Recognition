@@ -1,0 +1,40 @@
+{
+ "name": "CNN-Optuna",
+ "family": "CNN",
+ "cfg": {
+  "filters": 64,
+  "kernel": 9,
+  "blocks": 4,
+  "dropout": 0.58,
+  "lr": 0.0016
+ },
+ "seq_len": 128,
+ "seed": 42,
+ "params": 116934,
+ "run_key": "8ae063c58f",
+ "val_macro_f1": 0.9137830510179777,
+ "val_accuracy": 0.905328798185941,
+ "sel_val_macro_f1_mean_3seeds": 0.9298253376288187,
+ "sel_val_macro_f1_std": 0.014377164571263605,
+ "epochs_run": 14,
+ "best_epoch": 4,
+ "train_time_s": 2.9574293750338256,
+ "preprocessing": "models/preprocessing.json",
+ "split_id": "f7d6f076",
+ "protocol": {
+  "version": 1,
+  "loss": "cross_entropy",
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "batch_size": 128,
+  "max_epochs": 60,
+  "patience": 10,
+  "monitor": "val_loss",
+  "scheduler": "ReduceLROnPlateau(factor=0.5,patience=4)",
+  "augmentation": "none",
+  "device_type": "mps"
+ },
+ "git_commit_at_training": "1dbb518-dirty",
+ "saved_at_commit": "b156288"
+}

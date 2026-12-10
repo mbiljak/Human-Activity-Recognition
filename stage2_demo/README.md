@@ -161,5 +161,6 @@ neither exists. See [`data/README.md`](data/README.md).
   metrics in the third decimal; the committed cache reproduces the shown outputs exactly.
 
 ## Stage-2 commit
-Stage-2 work was committed incrementally on the project's `main` branch; the Stage-2 state is commit `1dbb518`, and
-this packaged folder is a later commit on the same branch.
+Stage-2 work was committed incrementally on `main` (commits `61eb8d6` → `fa16efd`); the Stage-2 demo state is
+commit `fa16efd`. The git hash printed inside the notebook is the working-tree state when it was executed, before
+the work was committed to this repository, so it does not match a commit on `main`.
